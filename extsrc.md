@@ -1,4 +1,4 @@
-# extsrc - Base extention interface and collection
+# extsrc - Base extention interface
 
 ## Goals
 
