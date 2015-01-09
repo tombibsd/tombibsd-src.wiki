@@ -1,4 +1,6 @@
-# Goals
+# modularetc - Modularize /etc
+
+## Goals
 
 - Modular (syspkg/pkgsrc) friendliness
 - Correct modularity and dependency
