@@ -1,1 +1,1 @@
-# periodic - Improve periodic scripts (daily, weekly, and monthly)
+# periodic - Improve periodic scripts (daily, weekly, monthly, and cron)
